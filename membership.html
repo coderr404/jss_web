@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership Registration | JSS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="assets/logo/jss-logo.png" alt="JSS Logo">
+        <div>
+            <h2>जन कल्याण संघर्ष समिति</h2>
+            <p>परसोडीह, केतार</p>
+        </div>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav id="navMenu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="committee.html">Committee</a>
+        <a href="membership.html">Membership</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="hero-tag">JOIN OUR ORGANIZATION</span>
+        <h1>सदस्यता पंजीकरण</h1>
+        <h2>जन कल्याण संघर्ष समिति (JSS)</h2>
+        <p>हमारे संगठन से जुड़कर समाज सेवा में अपना योगदान दें।</p>
+    </div>
+</section>
+
+<!-- MEMBERSHIP RULES -->
+
+<section class="welcome">
+    <div class="section-heading">
+        <span>RULES & REGULATIONS</span>
+        <h2>सदस्य नियमावली (11 नियम)</h2>
+        <p>सदस्य बनने से पहले सभी नियम ध्यानपूर्वक पढ़ें।</p>
+    </div>
+
+    <div class="rules-container">
+        <ol class="rules-list">
+            <li>संगठन के सभी सदस्यों को नियम का पालन करना अनिवार्य होगा।</li>
+
+            <li>प्रत्येक सदस्य राष्ट्रीयता, अनुशासन और सत्यनिष्ठा के मार्ग पर अडिग रहेगा।</li>
+
+            <li>संगठन के कार्यों में पारदर्शिता एवं ईमानदारी सर्वोपरि रखी जाएगी।</li>
+
+            <li>किसी भी प्रकार का जातिगत, धार्मिक या क्षेत्रीय भेदभाव वर्जित है।</li>
+
+            <li>सामाजिक सेवा, गरीब सहायता एवं जनकल्याण को प्राथमिकता दी जाएगी।</li>
+
+            <li>संगठन की बैठकों में समय पर उपस्थित होना एवं सक्रिय सहभागिता आवश्यक है।</li>
+
+            <li>सभी सदस्यों को शांति, सौहार्द एवं सहयोग का भाव बनाये रखना होगा।</li>
+
+            <li>संगठन के धन/संसाधनों का उपयोग केवल समाज हित एवं जनसेवा में किया जाएगा।</li>
+
+            <li>किसी भी सदस्य द्वारा अनैतिक, अवैध या हिंसक गतिविधि क्षम्य नहीं होगी।</li>
+
+            <li>संगठन के निर्णय सामूहिक विचार-विमर्श द्वारा लिये जायेंगे, सभी का मत सम्मानित होगा।</li>
+
+            <li>युवा, महिला एवं जरूरतमंदों को सशक्त बनाना संगठन का मूल उद्देश्य रहेगा।</li>
+        </ol>
+    </div>
+</section>
+
+<!-- REGISTRATION FORM -->
+
+<section class="objectives">
+    <div class="section-heading">
+        <span>MEMBER DETAILS</span>
+        <h2>सदस्यता आवेदन फॉर्म</h2>
+        <p>अपनी सही जानकारी भरें।</p>
+    </div>
+
+    <form id="membershipForm" class="membership-form">
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label>सदस्य का नाम *</label>
+                <input type="text" name="name" required>
+            </div>
+
+            <div class="form-group">
+                <label>पिता / पति का नाम *</label>
+                <input type="text" name="fatherName" required>
+            </div>
+
+            <div class="form-group">
+                <label>ग्राम *</label>
+                <input type="text" name="village" required>
+            </div>
+
+            <div class="form-group">
+                <label>पंचायत *</label>
+                <input type="text" name="panchayat" required>
+            </div>
+
+            <div class="form-group">
+                <label>प्रखंड *</label>
+                <input type="text" name="block" required>
+            </div>
+
+            <div class="form-group">
+                <label>जिला *</label>
+                <input type="text" name="district" required>
+            </div>
+
+            <div class="form-group">
+                <label>पिन कोड *</label>
+                <input type="text" name="pin" maxlength="6"
+                    pattern="[0-9]{6}" required>
+            </div>
+
+            <div class="form-group">
+                <label>मोबाइल नंबर *</label>
+                <input type="tel" name="mobile" maxlength="10"
+                    pattern="[6-9][0-9]{9}" required>
+            </div>
+
+            <div class="form-group">
+                <label>आधार नंबर</label>
+                <input type="text" name="aadhaar" maxlength="12"
+                    pattern="[0-9]{12}">
+            </div>
+
+            <div class="form-group">
+                <label>अपना फोटो *</label>
+                <input type="file" name="photo"
+                    accept="image/*" required>
+            </div>
+
+        </div>
+
+        <div class="agreement">
+            <label>
+                <input type="checkbox" id="agreeRules" required>
+                मैं जन कल्याण संघर्ष समिति के सभी 11 नियमों
+                को पढ़कर समझ चुका/चुकी हूँ और उनसे सहमत हूँ।
+            </label>
+        </div>
+
+        <button type="submit" class="btn">
+            आवेदन जमा करें
+        </button>
+
+        <p id="formMessage"></p>
+
+    </form>
+</section>
+
+<footer>
+    <h2>जन कल्याण संघर्ष समिति</h2>
+    <p>परसोडीह, केतार</p>
+    <p>समाज सेवा ही हमारा परम धर्म है।</p>
+    <p>© 2026 JSS. All Rights Reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>
